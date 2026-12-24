@@ -10,7 +10,6 @@ computer, in 99 languages.
 
 <p align="center">
   <a href="https://snapcraft.io/scripwave"><img src="screenshots/badges/snap-store.png" alt="Get it from the Snap Store" height="56"></a>
-  <img src="screenshots/badges/flathub.png" alt="Flathub: coming" height="56">
 </p>
 
 <!-- screenshots:lead:begin -->
@@ -41,8 +40,6 @@ To record from the microphone, allow it once (the app tells you when it is neede
 ```sh
 sudo snap connect scripwave:audio-record
 ```
-
-Flathub is coming. This page will say when.
 
 ## Features
 
