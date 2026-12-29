@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-12-30
 
 The first version: recordings become text and subtitles on this computer.
 
@@ -19,6 +19,7 @@ The first version: recordings become text and subtitles on this computer.
 - The transcript appears line by line while it is made, and keeps the newest line in view. Scroll back to read and it stays where you are, with a Newest lines button and a count of what came since; scroll to the end, or press Ctrl+End, and it follows again. Stop at any time and carry on later.
 - Play the recording beside the transcript: the line being spoken is highlighted, and a click on a time plays from there. Videos show the line as a subtitle. Drag the line beside the player to make the picture larger, or watch it full screen with the button, F or a double-click; Esc comes back.
 - Edit the text and the times (the chosen line shows an Edit button), split, join and delete lines, find and replace, undo and redo, even while the lines are still being made. Edits save on their own.
+- Search transcripts finds a transcript by a word that was said in it, as well as by its name.
 - A transcript whose media file was moved can be pointed to the file again.
 - Transcribe a file again with another model or language; the first transcript and its edits are kept.
 - Export plain text, SRT, VTT or LRC, with subtitle lines kept short enough to read.
