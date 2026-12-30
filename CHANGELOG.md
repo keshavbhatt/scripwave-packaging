@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1] - 2026-12-30
+
+### Fixed
+
+- Most MP3 files no longer stay on Transcribing forever: the ones made by the common MP3 encoders (LAME, and the programs built on it) are read to the end and transcribed.
+- A file whose sound stops decoding partway now says so, instead of waiting without end.
+
 ## [1.0.0] - 2026-12-30
 
 The first version: recordings become text and subtitles on this computer.
