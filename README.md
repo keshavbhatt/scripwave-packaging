@@ -10,6 +10,7 @@ computer, in 99 languages.
 
 <p align="center">
   <a href="https://snapcraft.io/scripwave"><img src="screenshots/badges/snap-store.png" alt="Get it from the Snap Store" height="56"></a>
+  <a href="https://github.com/keshavbhatt/scripwave-packaging/releases/latest"><img src="screenshots/badges/appimage.png" alt="Download as an AppImage" height="56"></a>
 </p>
 
 <!-- screenshots:lead:begin -->
@@ -40,6 +41,19 @@ To record from the microphone, allow it once (the app tells you when it is neede
 ```sh
 sudo snap connect scripwave:audio-record
 ```
+
+### AppImage
+
+For a distribution without snap, download `scripwave-<version>-x86_64.AppImage` from the
+[latest release](https://github.com/keshavbhatt/scripwave-packaging/releases/latest), then:
+
+```sh
+chmod +x scripwave-*-x86_64.AppImage
+./scripwave-*-x86_64.AppImage
+```
+
+It needs nothing installed and runs on distributions from 2022 on (x86_64). It does not update
+itself: download the file of a new release when one appears. Your transcripts and settings stay.
 
 ## Features
 
